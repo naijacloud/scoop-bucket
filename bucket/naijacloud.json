@@ -1,13 +1,13 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "1.12.0",
+  "version": "1.13.0",
   "description": "Deploy and manage NaijaCloud hosting from the terminal, and over MCP",
   "homepage": "https://naijacloud.com",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/naijacloud/nc-cli/releases/download/v1.12.0/naijacloud_1.12.0_windows_amd64.zip",
-      "hash": "c3b49d9b33e15276b2a911e2d64f24a048d3c63c4f5a5a1ef356e8aae0d07c83"
+      "url": "https://github.com/naijacloud/nc-cli/releases/download/v1.13.0/naijacloud_1.13.0_windows_amd64.zip",
+      "hash": "1f8d6c68bcf1dfbb835897308ea41f44d371f45e80d38a6a0bb403b7b45493d3"
     }
   },
   "bin": [
